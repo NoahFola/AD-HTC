@@ -1,0 +1,35 @@
+{
+  "name": "ad-htc-plant",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.18",
+    "lucide-react": "^0.474.0",
+    "next": "^16.1.6",
+    "plotly.js-dist-min": "^2.35.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-hot-toast": "^2.5.1",
+    "react-plotly.js": "^2.6.0",
+    "reactflow": "^11.11.4"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/node": "^20.17.10",
+    "@types/plotly.js": "^2.33.5",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/react-plotly.js": "^2.6.3",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.15",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5"
+  }
+}
